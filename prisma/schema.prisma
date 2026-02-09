@@ -1,0 +1,101 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                  String   @id @default(uuid())
+  email               String   @unique
+  plan                String   @default("TRIAL")
+  trialStart          DateTime?
+  trialEnd            DateTime?
+  stripeCustomerId    String?
+  stripeSubscriptionId String?
+  createdAt           DateTime @default(now())
+  watchlists          Watchlist[]
+  alerts              Alert[]
+  usage               UsageLimit[]
+}
+
+model Ticker {
+  ticker      String   @id
+  exchange    String
+  companyName String
+  sector      String?
+  region      String?
+  marketData  NormalizedMarketData?
+  news        NewsItem[]
+  reports     AiReport[]
+}
+
+model Watchlist {
+  id        String   @id @default(uuid())
+  userId    String
+  ticker    String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model NormalizedMarketData {
+  ticker       String   @id
+  snapshotJson String
+  updatedAt    DateTime @updatedAt
+  tickerRel    Ticker   @relation(fields: [ticker], references: [ticker])
+}
+
+model NewsItem {
+  id          String   @id @default(uuid())
+  ticker      String
+  sourceUrl   String
+  title       String
+  publishedAt DateTime
+  rawJson     String
+  scores      AiNewsScore[]
+  tickerRel   Ticker   @relation(fields: [ticker], references: [ticker])
+}
+
+model AiReport {
+  id           String   @id @default(uuid())
+  ticker       String
+  reportJson   String
+  modelVersion String
+  createdAt    DateTime @default(now())
+  tickerRel    Ticker   @relation(fields: [ticker], references: [ticker])
+}
+
+model AiNewsScore {
+  id          String   @id @default(uuid())
+  newsItemId  String
+  score       Int
+  sentiment   String
+  explanation String
+  createdAt   DateTime @default(now())
+  newsItem    NewsItem @relation(fields: [newsItemId], references: [id])
+}
+
+model Alert {
+    id          String @id @default(uuid())
+    userId      String
+    ticker      String
+    alertType   String
+    payloadJson String
+    createdAt   DateTime @default(now())
+    deliveredAt DateTime?
+    user        User @relation(fields: [userId], references: [id])
+}
+
+model UsageLimit {
+    id            String @id @default(uuid())
+    userId        String
+    day           DateTime @default(now())
+    reportsUsed   Int @default(0)
+    aiQuestionsUsed Int @default(0)
+    user          User @relation(fields: [userId], references: [id])
+}

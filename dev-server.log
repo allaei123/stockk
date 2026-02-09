@@ -1,0 +1,240 @@
+
+> stockk@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.104:3000
+- Environments: .env.local, .env
+
+✓ Starting...
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+✓ Ready in 3.4s
+ GET /dashboard 200 in 3.8s (compile: 1356ms, proxy.ts: 1347ms, render: 1101ms)
+ POST /dashboard 200 in 107ms (compile: 26ms, proxy.ts: 26ms, render: 55ms)
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 20.61458725s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"20s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+ GET /report/AAPL 200 in 53s (compile: 2.2s, proxy.ts: 36ms, render: 51s)
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 8.5s (compile: 445ms, proxy.ts: 501ms, render: 7.6s)
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 7.8s (compile: 12ms, proxy.ts: 28ms, render: 7.7s)
+ POST /api/chat 200 in 10.9s (compile: 486ms, proxy.ts: 46ms, render: 10.4s)
+✓ Compiled in 1080ms
+✓ Compiled in 785ms
+ POST /api/chat 200 in 11.6s (compile: 24ms, proxy.ts: 575ms, render: 11.0s)
+✓ Compiled in 918ms
+✓ Compiled in 249ms
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 22.323431167s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"22s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+ GET /report/AAPL 200 in 21.3s (compile: 548ms, proxy.ts: 17ms, render: 20.7s)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Alert`.`id`, `main`.`Alert`.`userId`, `main`.`Alert`.`ticker`, `main`.`Alert`.`alertType`, `main`.`Alert`.`payloadJson`, `main`.`Alert`.`createdAt`, `main`.`Alert`.`deliveredAt` FROM `main`.`Alert` WHERE (`main`.`Alert`.`userId` = ? AND `main`.`Alert`.`ticker` = ?) ORDER BY `main`.`Alert`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/alerts?ticker=AAPL 200 in 962ms (compile: 96ms, proxy.ts: 466ms, render: 399ms)
+Search query: lılak
+Yahoo Finance API URL: https://query1.finance.yahoo.com/v1/finance/search?q=l%C4%B1lak&quotesCount=10&newsCount=0
+Search query: lılak.
+Yahoo Finance API URL: https://query1.finance.yahoo.com/v1/finance/search?q=l%C4%B1lak.&quotesCount=10&newsCount=0
+ GET /api/search?q=l%C4%B1lak 200 in 889ms (compile: 415ms, proxy.ts: 35ms, render: 439ms)
+Search query: lılak.ıs
+Yahoo Finance API URL: https://query1.finance.yahoo.com/v1/finance/search?q=l%C4%B1lak.%C4%B1s&quotesCount=10&newsCount=0
+ GET /api/search?q=l%C4%B1lak. 200 in 536ms (compile: 34ms, proxy.ts: 184ms, render: 318ms)
+ GET /api/search?q=l%C4%B1lak.%C4%B1s 200 in 236ms (compile: 20ms, proxy.ts: 41ms, render: 175ms)
+ GET /dashboard 200 in 352ms (compile: 95ms, proxy.ts: 139ms, render: 119ms)
+Search query: L
+Yahoo Finance API URL: https://query1.finance.yahoo.com/v1/finance/search?q=L&quotesCount=10&newsCount=0
+Search query: LU
+Yahoo Finance API URL: https://query1.finance.yahoo.com/v1/finance/search?q=LU&quotesCount=10&newsCount=0
+ GET /api/search?q=L 200 in 981ms (compile: 12ms, proxy.ts: 446ms, render: 522ms)
+ GET /api/search?q=LU 200 in 451ms (compile: 14ms, proxy.ts: 41ms, render: 396ms)
+Search query: LILAK
+Yahoo Finance API URL: https://query1.finance.yahoo.com/v1/finance/search?q=LILAK&quotesCount=10&newsCount=0
+ GET /api/search?q=LILAK 200 in 350ms (compile: 21ms, proxy.ts: 61ms, render: 268ms)
+✓ Compiled in 249ms
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 19.971983741s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"19s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+ GET /report/LILAK.IS 200 in 32.9s (compile: 63ms, proxy.ts: 38ms, render: 32.8s)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 11.9s (compile: 19ms, proxy.ts: 71ms, render: 11.8s)
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 9.9s (compile: 16ms, proxy.ts: 36ms, render: 9.8s)
+✓ Compiled in 2.8s
+✓ Compiled in 1717ms
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 42.412889617s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"42s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+ GET /report/LILAK.IS?period=all 200 in 33.8s (compile: 874ms, proxy.ts: 439ms, render: 32.5s)
+✓ Compiled in 1161ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 14.1s (compile: 68ms, proxy.ts: 419ms, render: 13.6s)
+ POST /report/LILAK.IS?period=all 200 in 155ms (compile: 56ms, proxy.ts: 22ms, render: 78ms)
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 9.016797698s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"9s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ GET /report/LILAK.IS?period=all 200 in 48s (compile: 1757ms, proxy.ts: 36ms, render: 46s)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 11.3s (compile: 12ms, proxy.ts: 36ms, render: 11.3s)
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 8.8s (compile: 10ms, proxy.ts: 17ms, render: 8.8s)
+○ Compiling /recent ...
+ GET /recent 200 in 4.2s (compile: 3.6s, proxy.ts: 527ms, render: 51ms)
+ GET /intelligence 200 in 1619ms (compile: 1523ms, proxy.ts: 36ms, render: 60ms)
+ GET /intelligence/predictions 404 in 484ms (compile: 319ms, proxy.ts: 32ms, render: 133ms)
+ GET /intelligence/predictions 404 in 329ms (compile: 40ms, proxy.ts: 27ms, render: 263ms)
+ POST /intelligence/predictions 404 in 80ms (compile: 29ms, proxy.ts: 23ms, render: 28ms)
+ GET /intelligence 200 in 247ms (compile: 17ms, proxy.ts: 34ms, render: 196ms)
+ POST /intelligence 200 in 83ms (compile: 25ms, proxy.ts: 26ms, render: 33ms)
+ GET /intelligence/agents 404 in 84ms (compile: 22ms, proxy.ts: 16ms, render: 46ms)
+ GET /intelligence/agents 404 in 172ms (compile: 25ms, proxy.ts: 22ms, render: 125ms)
+ POST /intelligence/agents 404 in 53ms (compile: 21ms, proxy.ts: 16ms, render: 16ms)
+ GET /intelligence 200 in 192ms (compile: 12ms, proxy.ts: 22ms, render: 158ms)
+ POST /intelligence 200 in 68ms (compile: 18ms, proxy.ts: 25ms, render: 24ms)
+ GET /recent 200 in 108ms (compile: 30ms, proxy.ts: 31ms, render: 47ms)
+ GET /alerts 200 in 226ms (compile: 139ms, proxy.ts: 35ms, render: 52ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Alert`.`id`, `main`.`Alert`.`userId`, `main`.`Alert`.`ticker`, `main`.`Alert`.`alertType`, `main`.`Alert`.`payloadJson`, `main`.`Alert`.`createdAt`, `main`.`Alert`.`deliveredAt` FROM `main`.`Alert` WHERE `main`.`Alert`.`userId` = ? ORDER BY `main`.`Alert`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /watchlist 200 in 2.3s (compile: 2.1s, proxy.ts: 26ms, render: 99ms)
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+Alerts GET Error: ClerkAPIResponseError: 
+    at async getOrCreateUser (src\lib\user.ts:5:18)
+    at async GET (src\app\api\alerts\route.ts:15:22)
+  3 |
+  4 | export async function getOrCreateUser() {
+> 5 |     const user = await currentUser();
+    |                  ^
+  6 |
+  7 |     if (!user) return null;
+  8 | {
+  cause: undefined,
+  clerkError: true,
+  code: 'api_response_error',
+  longMessage: undefined,
+  docsUrl: undefined,
+  status: undefined,
+  clerkTraceId: '',
+  retryAfter: undefined,
+  errors: [Array]
+}
+ GET /api/alerts 500 in 11.9s (compile: 21ms, proxy.ts: 25ms, render: 11.8s)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 25.2s (compile: 31ms, proxy.ts: 37ms, render: 25.2s)
+ GET /api/alerts 200 in 30.5s (compile: 61ms, proxy.ts: 28ms, render: 30.5s)
+ GET /api/watchlist 200 in 12.4s (compile: 14ms, proxy.ts: 37ms, render: 12.4s)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Alert`.`id`, `main`.`Alert`.`userId`, `main`.`Alert`.`ticker`, `main`.`Alert`.`alertType`, `main`.`Alert`.`payloadJson`, `main`.`Alert`.`createdAt`, `main`.`Alert`.`deliveredAt` FROM `main`.`Alert` WHERE `main`.`Alert`.`userId` = ? ORDER BY `main`.`Alert`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /dashboard 200 in 251ms (compile: 39ms, proxy.ts: 36ms, render: 175ms)
+ GET /report/LILAK.IS?period=all 200 in 3.1s (compile: 83ms, proxy.ts: 31ms, render: 3.0s)
+ GET /report/LILAK.IS 200 in 2.7s (compile: 49ms, proxy.ts: 64ms, render: 2.6s)
+ GET /api/alerts 200 in 6.0s (compile: 41ms, proxy.ts: 50ms, render: 5.9s)
+ GET /api/alerts 200 in 6.0s (compile: 71ms, proxy.ts: 61ms, render: 5.9s)
+ GET / 200 in 1305ms (compile: 196ms, proxy.ts: 33ms, render: 1076ms)
+Alerts GET Error: ClerkAPIResponseError: 
+    at async getOrCreateUser (src\lib\user.ts:5:18)
+    at async GET (src\app\api\alerts\route.ts:15:22)
+  3 |
+  4 | export async function getOrCreateUser() {
+> 5 |     const user = await currentUser();
+    |                  ^
+  6 |
+  7 |     if (!user) return null;
+  8 | {
+  cause: undefined,
+  clerkError: true,
+  code: 'api_response_error',
+  longMessage: undefined,
+  docsUrl: undefined,
+  status: undefined,
+  clerkTraceId: '',
+  retryAfter: undefined,
+  errors: [Array]
+}
+ POST / 200 in 1898ms (compile: 1570ms, proxy.ts: 92ms, render: 235ms)
+○ Compiling /legal/disclaimer ...
+ GET /legal/disclaimer 200 in 6.3s (compile: 5.6s, proxy.ts: 24ms, render: 681ms)
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 48.944063687s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"48s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+ GET / 200 in 287ms (compile: 50ms, proxy.ts: 56ms, render: 180ms)
+ GET /dashboard 200 in 2.8s (compile: 215ms, proxy.ts: 846ms, render: 1722ms)
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 50.837844544s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"50s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 27.48889327s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"model":"gemini-2.0-flash","location":"global"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"27s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+ GET /report/GOOGL 200 in 46s (compile: 130ms, proxy.ts: 47ms, render: 46s)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 8.2s (compile: 7ms, proxy.ts: 23ms, render: 8.2s)
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`plan`, `main`.`User`.`trialStart`, `main`.`User`.`trialEnd`, `main`.`User`.`stripeCustomerId`, `main`.`User`.`stripeSubscriptionId`, `main`.`User`.`createdAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Watchlist`.`id`, `main`.`Watchlist`.`userId`, `main`.`Watchlist`.`ticker`, `main`.`Watchlist`.`createdAt` FROM `main`.`Watchlist` WHERE `main`.`Watchlist`.`userId` = ? ORDER BY `main`.`Watchlist`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/watchlist 200 in 7.6s (compile: 6ms, proxy.ts: 23ms, render: 7.6s)
+[AI] Attempting summary with model: gemini-2.0-flash
+[AI] Model gemini-2.0-flash failed: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 38.908118163s. [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count","quotaId":"GenerateContentInputTokensPerModelPerMinute-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}},{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.0-flash"}}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"38s"}]
+[AI] Attempting summary with model: gemini-flash-latest
+ GET /report/GOOGL?period=all 200 in 37.3s (compile: 94ms, proxy.ts: 564ms, render: 36.6s)
